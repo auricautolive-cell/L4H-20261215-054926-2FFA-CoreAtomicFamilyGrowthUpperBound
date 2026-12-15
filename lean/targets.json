@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FFA-CoreAtomicFamilyGrowthUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c6f0c7c86799c46ffad41f3f989a300a0bbdb8158a4af7fbd33d82a176888641",
+      "source": {
+        "revision": "2343834d7d2630238613f90f936f4172a092e723",
+        "path": "README.md",
+        "sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d",
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 20, Lemma A.2",
+        "prior_credit": "Dubin and Peled prove Lemma A.2 in the appendix."
+      },
+      "reading": {
+        "en": {
+          "statement": "As $k\\to\\infty$, $a_d(k)\\le k^{dk}\\exp((U+o(1))k)$.",
+          "title": "Growth bound for core atomic families",
+          "value": "Repeated incidence imposes restrictions on the remaining vertices after a split."
+        },
+        "zh": {
+          "statement": "当 $k\\to\\infty$ 时，$a_d(k)\\le k^{dk}\\exp((U+o(1))k)$。",
+          "title": "核心原子族数量的增长上界",
+          "value": "顶点重复出现的条件约束分解后剩余顶点的选择。"
+        }
+      }
+    }
+  }
 }
