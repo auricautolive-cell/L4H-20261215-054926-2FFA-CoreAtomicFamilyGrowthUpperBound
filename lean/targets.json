@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "c6f0c7c86799c46ffad41f3f989a300a0bbdb8158a4af7fbd33d82a176888641",
-      "source": {
-        "revision": "2343834d7d2630238613f90f936f4172a092e723",
-        "path": "README.md",
-        "sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d",
-        "authors": [
-          "Oren Dubin",
-          "Yuval Peled"
-        ],
-        "locator": "p. 20, Lemma A.2",
-        "prior_credit": "Dubin and Peled prove Lemma A.2 in the appendix."
-      },
       "reading": {
         "en": {
           "statement": "As $k\\to\\infty$, $a_d(k)\\le k^{dk}\\exp((U+o(1))k)$.",
@@ -36,7 +23,44 @@
           "title": "核心原子族数量的增长上界",
           "value": "顶点重复出现的条件约束分解后剩余顶点的选择。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Both endpoints lie strictly between zero and one.",
+        "correspondence": {
+          "conclusion": "As $k\\to\\infty$, $a_d(k)\\le k^{dk}\\exp((U+o(1))k)$.",
+          "correspondence": "An arbitrary positive error in the exponential rate expresses the upper bound with vanishing error. Subtracting the constant and linear terms of the exponential gives the required series starting at degree two.",
+          "definitions": "Fix $d\\ge2$. On $d+1$ vertices the only atomic family consists of the full set. On larger sets it is a union of two atomic families on proper subsets covering the set and intersecting in $d$ vertices. On $[k]$ let $t_d(k)$ count atomic families and $a_d(k)$ those with each vertex in at least two members. For $0<a,\\beta<1/2$ and $x>0$ put $h(u)=(d-1)\\frac{u}{1-u}\\log u-2\\log(1-u)$, $\\eta=\\max\\{h(\\beta),h(2\\beta)\\}$, $H(u)=-u\\log u-(1-u)\\log(1-u)$, $\\Psi(u)=-(d-1)H(u)-\\log((d+1)!)+u(1+x+\\eta)+(1-u)((d+1)\\log(d+1)-d+\\log(e^x-1-x)-(d+1)\\log x)$, $U=\\max\\{\\Psi(a),\\Psi(2a)\\}$.",
+          "hypotheses": "All parameters are fixed before the order threshold.",
+          "reviewer": "site-review-o9ggGOFt07m5oKAatUAlP_MRXfYmPsyMU4FbIn7ULYQ",
+          "scope": "p. 20, Lemma A.2",
+          "source_statement": "LemmaA.2. Fix an integer d≥2 and constants a,β ∈(0,1/2) and x>0. Let η= ηd(β)\nand Ud(a,β,x) = max{Ψd,x,η(a),Ψd,x,η(2a)}. Then, as k→∞,\nad(k) ≤kdkexp (Ud(a,β,x) + o(1))k ."
+        },
+        "dependencies": "Finite families, factorial, real logarithm and exponential.",
+        "domains": "Labelled finite sets and real parameters.",
+        "evidence": {
+          "audit_sha256": "e29b41c3b68193e6f1e0d5d08fcf2ca9daf708e9eafdf5c0f3c68e81ff6107cf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7d156617ef2ccd3a05a7ccf9429ea140b456aa140cea7cf25abd5f478bc4ed63"
+        },
+        "nonvacuity": "The interval contains one quarter.",
+        "preparer": "site-publication-2343834d7d2630238613f90f936f4172a092e723",
+        "reviewer": "site-review-o9ggGOFt07m5oKAatUAlP_MRXfYmPsyMU4FbIn7ULYQ",
+        "source_sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d",
+        "target_digest": "c6f0c7c86799c46ffad41f3f989a300a0bbdb8158a4af7fbd33d82a176888641"
+      },
+      "source": {
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 20, Lemma A.2",
+        "path": "README.md",
+        "prior_credit": "Dubin and Peled prove Lemma A.2 in the appendix.",
+        "revision": "2343834d7d2630238613f90f936f4172a092e723",
+        "sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d"
+      },
+      "state": "ready",
+      "target_digest": "c6f0c7c86799c46ffad41f3f989a300a0bbdb8158a4af7fbd33d82a176888641"
     }
   }
 }
