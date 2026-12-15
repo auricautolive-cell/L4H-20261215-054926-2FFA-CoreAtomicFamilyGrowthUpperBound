@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "LemmaA.2. Fix an integer d≥2 and constants a,β ∈(0,1/2) and x>0. Let η= ηd(β)\nand Ud(a,β,x) = max{Ψd,x,η(a),Ψd,x,η(2a)}. Then, as k→∞,\nad(k) ≤kdkexp (Ud(a,β,x) + o(1))k .",
+      "id": "coregrowth",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∀ a b x : ℝ, 0 < a → a < 1/2 → 0 < b → b < 1/2 → 0 < x →\n    let ψ := psiBound d x (etaBound d b)\n    ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ k ≥ N,\n      (coreCount d k : ℝ) ≤ (k : ℝ)^(d*k) *\n        Real.exp ((max (ψ a) (ψ (2*a)) + ε)*k)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-2343834d7d2630238613f90f936f4172a092e723",
+  "reading": {
+    "en": {
+      "contribution": "The free parameters give a family of upper estimates for the core count.",
+      "credit": "Dubin and Peled prove Lemma A.2 in the appendix.",
+      "motivation": "Repeated incidence imposes restrictions on the remaining vertices after a split.",
+      "statement": "As $k\\to\\infty$, $a_d(k)\\le k^{dk}\\exp((U+o(1))k)$.",
+      "title": "Growth bound for core atomic families"
+    },
+    "zh": {
+      "contribution": "自由参数给出一组核心原子族数量的上界。",
+      "credit": "Dubin 和 Peled 在附录证明引理 A.2。",
+      "motivation": "顶点重复出现的条件约束分解后剩余顶点的选择。",
+      "statement": "当 $k\\to\\infty$ 时，$a_d(k)\\le k^{dk}\\exp((U+o(1))k)$。",
+      "title": "核心原子族数量的增长上界"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-054926-2FFA-CoreAtomicFamilyGrowthUpperBound",
+  "review_scope": {
+    "boundary_cases": "Both endpoints lie strictly between zero and one.",
+    "correspondence": {
+      "conclusion": "As $k\\to\\infty$, $a_d(k)\\le k^{dk}\\exp((U+o(1))k)$.",
+      "correspondence": "An arbitrary positive error in the exponential rate expresses the upper bound with vanishing error. Subtracting the constant and linear terms of the exponential gives the required series starting at degree two.",
+      "definitions": "Fix $d\\ge2$. On $d+1$ vertices the only atomic family consists of the full set. On larger sets it is a union of two atomic families on proper subsets covering the set and intersecting in $d$ vertices. On $[k]$ let $t_d(k)$ count atomic families and $a_d(k)$ those with each vertex in at least two members. For $0<a,\\beta<1/2$ and $x>0$ put $h(u)=(d-1)\\frac{u}{1-u}\\log u-2\\log(1-u)$, $\\eta=\\max\\{h(\\beta),h(2\\beta)\\}$, $H(u)=-u\\log u-(1-u)\\log(1-u)$, $\\Psi(u)=-(d-1)H(u)-\\log((d+1)!)+u(1+x+\\eta)+(1-u)((d+1)\\log(d+1)-d+\\log(e^x-1-x)-(d+1)\\log x)$, $U=\\max\\{\\Psi(a),\\Psi(2a)\\}$.",
+      "hypotheses": "All parameters are fixed before the order threshold.",
+      "reviewer": "site-review-o9ggGOFt07m5oKAatUAlP_MRXfYmPsyMU4FbIn7ULYQ",
+      "scope": "p. 20, Lemma A.2",
+      "source_statement": "LemmaA.2. Fix an integer d≥2 and constants a,β ∈(0,1/2) and x>0. Let η= ηd(β)\nand Ud(a,β,x) = max{Ψd,x,η(a),Ψd,x,η(2a)}. Then, as k→∞,\nad(k) ≤kdkexp (Ud(a,β,x) + o(1))k ."
+    },
+    "dependencies": "Finite families, factorial, real logarithm and exponential.",
+    "domains": "Labelled finite sets and real parameters.",
+    "nonvacuity": "The interval contains one quarter.",
+    "preparer": "site-publication-2343834d7d2630238613f90f936f4172a092e723",
+    "reviewer": "site-review-o9ggGOFt07m5oKAatUAlP_MRXfYmPsyMU4FbIn7ULYQ",
+    "source_sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d",
+    "target_digest": "c6f0c7c86799c46ffad41f3f989a300a0bbdb8158a4af7fbd33d82a176888641"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oren Dubin",
+      "Yuval Peled"
+    ],
+    "locator": "p. 20, Lemma A.2",
+    "path": "README.md",
+    "prior_credit": "Dubin and Peled prove Lemma A.2 in the appendix.",
+    "revision": "2343834d7d2630238613f90f936f4172a092e723",
+    "sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d"
+  },
+  "source_digest": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d",
+  "sources": {
+    "README.md": {
+      "sha256": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Finset\n\nvariable {α : Type} [DecidableEq α]\n\ninductive DubinPeled.Atomic (d : ℕ) : Finset α → Finset (Finset α) → Prop where\n  | leaf (V : Finset α) (size : V.card = d + 1) : DubinPeled.Atomic d V {V}\n  | split {U V : Finset α} {F H : Finset (Finset α)}\n      (left : DubinPeled.Atomic d U F) (right : DubinPeled.Atomic d V H)\n      (overlap : (U ∩ V).card = d) : DubinPeled.Atomic d (U ∪ V) (F ∪ H)\n\n\nnoncomputable def coreCount (d k : ℕ) : ℕ :=\n  ({F : Finset (Finset (Fin k)) | DubinPeled.Atomic d Finset.univ F ∧\n    ∀ v : Fin k, 2 ≤ (F.filter (v ∈ ·)).card} : Set _).ncard\n\nnoncomputable def correction (d : ℕ) (u : ℝ) : ℝ :=\n  ((d : ℝ)-1)*u/(1-u)*Real.log u - 2*Real.log (1-u)\n\nnoncomputable def etaBound (d : ℕ) (b : ℝ) : ℝ :=\n  max (correction d b) (correction d (2*b))\n\nnoncomputable def entropyTerm (u : ℝ) :=\n  -u*Real.log u - (1-u)*Real.log (1-u)\n\nnoncomputable def psiBound (d : ℕ) (x η u : ℝ) : ℝ :=\n  -((d : ℝ)-1)*entropyTerm u - Real.log (Nat.factorial (d+1)) + u*(1+x+η) +\n  (1-u)*(((d : ℝ)+1)*Real.log (d+1) - d + Real.log (Real.exp x - 1 - x) -\n    ((d : ℝ)+1)*Real.log x)\n\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∀ a b x : ℝ, 0 < a → a < 1/2 → 0 < b → b < 1/2 → 0 < x →\n    let ψ := psiBound d x (etaBound d b)\n    ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ k ≥ N,\n      (coreCount d k : ℝ) ≤ (k : ℝ)^(d*k) *\n        Real.exp ((max (ψ a) (ψ (2*a)) + ε)*k)",
+    "state": "preparing",
+    "target_digest": "c6f0c7c86799c46ffad41f3f989a300a0bbdb8158a4af7fbd33d82a176888641"
+  },
+  "target_id": "proposition"
+}

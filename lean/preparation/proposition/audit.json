@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both endpoints of the subfamily size range are included and convexity ensures one maximizes the displayed exponent.",
+      "clause": "coregrowth",
+      "conclusion": "The bound is the expected growth factor times the exponential of the worse of the two endpoint rate values plus slack.",
+      "definitions": "The normalized exponent uses binary entropy, the endpoint correction and the truncated exponential series starting at degree two.",
+      "dependencies": "The proof uses equation five evaluated at x, then Stirling's approximation with the estimated atomic count.",
+      "hypotheses": "The open half intervals keep the entropy fractions in its interior, and positive x gives a positive truncated series.",
+      "nonvacuity": "The positive parameter x can be one and the two fractions can both be one quarter.",
+      "quantifiers": "The dimension, a, beta and x are fixed before the order tends to infinity, and any positive slack is then allowed.",
+      "scope_and_credit": "The entropy and exponential upper bound is the Dubin and Peled Lemma A.2 on pages twenty and twenty-one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7d156617ef2ccd3a05a7ccf9429ea140b456aa140cea7cf25abd5f478bc4ed63",
+  "repository": "lean4human/L4H-20261215-054926-2FFA-CoreAtomicFamilyGrowthUpperBound",
+  "reviewer_operation": "site-review-o9ggGOFt07m5oKAatUAlP_MRXfYmPsyMU4FbIn7ULYQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The dimension, a, beta and x are fixed before the order tends to infinity, and any positive slack is then allowed. The bound is the expected growth factor times the exponential of the worse of the two endpoint rate values plus slack. The proof uses equation five evaluated at x, then Stirling's approximation with the estimated atomic count. The entropy and exponential upper bound is the Dubin and Peled Lemma A.2 on pages twenty and twenty-one.",
+  "source_digest": "c592b63f3e066ba99b1966fa1d08a70002c019f7e338a36d6789427a9b01589d",
+  "target_id": "proposition"
+}
